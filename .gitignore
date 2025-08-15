@@ -1,0 +1,4 @@
+bin/
+ansible_collections
+service_account_key_file.json
+*.pem

@@ -1,0 +1,9 @@
+#cloud-config
+
+# Disable growpart to create second partition
+growpart:
+  mode: "off"
+
+# Required to prevent parted errors
+runcmd:
+  - [sgdisk, -e, /dev/vda]
